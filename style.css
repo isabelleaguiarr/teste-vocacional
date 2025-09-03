@@ -1,0 +1,113 @@
+/* Fundo da página */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7; /* cinza muito claro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container geral */
+.container {
+  width: 400px;
+  max-width: 90%;
+  background-color: #ffffff; /* branco */
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  color: #333;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Chat */
+#chat-box {
+  height: 400px;
+  overflow-y: auto;
+  background-color: #fcfcfc; /* bege muito claro */
+  padding: 10px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Mensagens */
+.message {
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 80%;
+  word-wrap: break-word;
+  animation: fadeIn 0.3s ease;
+  font-size: 14px;
+}
+
+/* Mensagem do bot */
+.bot {
+  align-self: flex-start;
+  background-color: #e0e0e0; /* cinza claro */
+  color: #333;
+}
+
+/* Mensagem do usuário */
+.user {
+  align-self: flex-end;
+  background-color: #a0d8f1; /* azul pastel */
+  color: #333;
+}
+
+/* Caixa de input */
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Input de texto */
+#user-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Botão enviar */
+#send-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 15px;
+  background-color: #a0d8f1; /* azul pastel */
+  color: #333;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+#send-btn:hover {
+  background-color: #7cc0e0;
+}
+
+/* Resultado final */
+#result {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
